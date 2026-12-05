@@ -1,0 +1,20 @@
+{
+  "name": "graypy",
+  "package": "graypy",
+  "version": "1.0.0",
+  "title": "مكتبة graypy — مكتبة graypy للغة APL للغة APL",
+  "description": "مكتبة graypy للغة APL. كلمات عربية للغة APL تلف حزمة graypy.",
+  "entry": "graypy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "graypy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "graypy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-graypy"
+}
